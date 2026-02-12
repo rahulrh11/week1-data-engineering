@@ -43,8 +43,8 @@ Data stored in GCS bucket in folders:
 clickstream/ingest_date=YYYY-MM-DD/  
 transactions/ingest_date=YYYY-MM-DD/
 
-## bucket
-![BUCKET](BUCKET.png)
+## bucket image
+![BUCKET](bucket.png)
 
 ## clickstream_cleaned_csv
 ![CLICKSTREAM](CLICKSTREAM_CLEANED.png)
