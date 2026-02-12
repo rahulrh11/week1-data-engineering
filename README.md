@@ -44,7 +44,7 @@ clickstream/ingest_date=YYYY-MM-DD/
 transactions/ingest_date=YYYY-MM-DD/
 
 ## bucket
-![BUCKET](BUCKET.png)
+![BUCKET](bucket.png)
 
 ## clickstream_cleaned_csv
 ![CLICKSTREAM](CLICKSTREAM_CLEANED.png)
